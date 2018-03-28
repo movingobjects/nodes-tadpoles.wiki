@@ -7,22 +7,22 @@
   - Natural & artificial selection
   - Predators & prey
   - Antigens & antibodies
-- Crowd dynamics
+  - Virtual pets
 - Vehicles
   - Cleaning machines vs disorder
 
 ### Emergent structures
-- Gradient noise
-  - Landscapes
+- Gradient noise systems
+  - Generative landscapes
   - Flow-fields
 - Fractals
-  - Diffusion-limited aggregation
+  - Diffusion-limited aggregation systems
   - Tree growth
-  - Lichtenberg figure
-- Reaction/diffusion
-
-### Particle systems
-- Physics
+  - Lichtenberg figures
+- Reaction/diffusion systems
+- Particle systems
+- Attractors
+- Galaxies
 
 ### Clocks & calendars
 - Grid calendar
@@ -30,15 +30,6 @@
 
 ### Electronics
 - Arduino
-  - Controller box
-  - LED visualization
+  - Controller boxes
+  - LED visualizations
 - Projections
-
-### Music
-- Algorithmic composition
-  - Autonomous agent composition
-- Music visualization
-
-### Games
-- Virtual pet
-- 2D planetoid universe
