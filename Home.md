@@ -28,6 +28,12 @@
 - Grid calendar
 - Day clock/year clock
 
+### Electronics
+- Arduino
+  - Controller box
+  - LED visualization
+- Projections
+
 ### Music
 - Algorithmic composition
   - Autonomous agent composition
